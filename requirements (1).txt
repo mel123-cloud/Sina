@@ -1,0 +1,8 @@
+mediapipe==0.10.14
+opencv-python
+numpy
+tensorflow
+scikit-learn
+pyttsx3
+anthropic
+edge-tts
